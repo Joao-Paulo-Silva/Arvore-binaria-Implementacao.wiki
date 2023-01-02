@@ -4,7 +4,7 @@ Biblioteca ``console-IO.h``, essa lib, serve para entrada e saída de dados.
 
 ---
 
-Ir para a biblioteca [clique aqui!](../model/console-IO.h)
+Ir para a biblioteca [clique aqui!](https://github.com/Joao-Paulo-Silva/Arvore-binaria-Implementacao/tree/main//model/console-IO.h)
 
 ---
 
@@ -65,7 +65,7 @@ Library ``console-IO.h``, this lib is for input and output data.
 
 ---
 
-Go to the library [click here!](../controll/gerenciaProdutos.h)
+Go to the library [click here!](https://github.com/Joao-Paulo-Silva/Arvore-binaria-Implementacao/tree/main//controll/gerenciaProdutos.h)
 
 ---
 
