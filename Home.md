@@ -11,7 +11,7 @@
 ---
 ### Documentação do projeto / project documentation:
 
-3. [Docs.](docs/indice#-índice-)
+3. [Docs.](indice#-índice-)
 
 
 ## Português
